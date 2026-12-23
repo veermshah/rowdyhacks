@@ -8,6 +8,10 @@ them involve real hardware or a real phone call.
 
 **Play it:** https://sa-night-drive.vercel.app (keyboard works too: WASD, X to reverse)
 
+[![Inked comic hands grip an invisible steering wheel and a red car races through San Antonio at night](docs/film-preview.webp)](https://www.veermshah.com/projects/hack-stash/#film)
+
+[Watch the film with sound](https://www.veermshah.com/projects/hack-stash/#film) (0:45).
+
 ![Driving through downtown San Antonio with the route ribbon, minimap and police distance](docs/demo.gif)
 
 ![Start screen](docs/landing.png)
